@@ -1,0 +1,20 @@
+THRILLS COUTURE — PREMIUM UI UPDATE
+
+What's improved:
+- Luxury editorial storefront styling, with warm ivory, espresso, muted wine and champagne accents.
+- Restrained liquid-glass effects on the sticky navigation, category drawer and product quick-add controls.
+- Animated hamburger, working category drawer and click-away / Escape-to-close behavior.
+- Live product search and category filtering.
+- Responsive product cards and layouts.
+- Cart quantity badge updates when products are added.
+- Cart page quantity Update and Remove actions now persist to localStorage and refresh totals.
+- Delivery selection persists; totals recalculate for products, delivery and estimated tax.
+- Empty-cart state and responsive checkout styling.
+- Login/signup screens restyled.
+
+Important existing-project notes:
+- Product catalogue content remains the existing data/product.js data; categories are inferred from the current product names. Update those mappings when adding more product types.
+- Authentication, payment processing and actual order submission are not connected. The place-order button explains this instead of pretending to complete a purchase.
+- For ES modules/localStorage, run through VS Code Live Server or another local HTTP server rather than opening index.html as a file.
+- Google Fonts load from Google when online; fallback fonts are defined.
+- Original source project was preserved separately; this is a separate redesign copy.

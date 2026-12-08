@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#211b18">
+  <meta name="description" content="Discover considered style, premium fabrics and statement pieces at Thrills Couture.">
+  <title>Thrills Couture — Style, considered.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/home.css">
+</head>
+<body>
+  <div class="announcement-bar"><span>THOUGHTFULLY CURATED STYLE</span><span class="announcement-dot">✦</span><span>Pieces for every kind of occasion</span></div>
+  <header class="nav-bar">
+    <button class="hamburger" id="hamburger" type="button" aria-label="Open categories" aria-expanded="false" aria-controls="categoryMenu"><span></span><span></span></button>
+    <a class="brand-lockup" href="index.html" aria-label="Thrills Couture home"><img src="logo&icon/THRILL.JPG" class="logo" alt="Thrills Couture"><span class="brand-wordmark">THRILLS <small>COUTURE</small></span></a>
+    <label class="search-wrap"><span class="search-symbol" aria-hidden="true">⌕</span><input type="search" placeholder="Search clothing, fabrics, accessories…" class="search-input" id="productSearch" aria-label="Search products"><kbd>↵</kbd></label>
+    <div class="nav-actions"><a class="account-link" href="login.html">Account</a><a href="checkout.html" class="cart-link" aria-label="View shopping bag"><span class="bag-symbol" aria-hidden="true">♧</span><span class="cart-label">Bag</span><span class="cart-quantity js-cart-quantity">0</span></a></div>
+  </header>
+  <div class="menu-scrim" id="menuScrim"></div>
+  <nav class="category-menu" id="categoryMenu" aria-label="Shop categories">
+    <div class="menu-heading"><span>EXPLORE THRILLS</span><button type="button" id="closeMenu" aria-label="Close categories">×</button></div>
+    <p class="menu-intro">Find your next favourite.</p>
+    <button class="category-option active" data-category="all" type="button"><span>Everything</span><span>↗</span></button>
+    <button class="category-option" data-category="fabrics" type="button"><span>Fabrics & materials</span><span>↗</span></button>
+    <button class="category-option" data-category="womenswear" type="button"><span>Ladies' wear</span><span>↗</span></button>
+    <button class="category-option" data-category="occasionwear" type="button"><span>Occasionwear</span><span>↗</span></button>
+    <button class="category-option" data-category="accessories" type="button"><span>Accessories</span><span>↗</span></button>
+    <div class="menu-note">PERSONAL STYLE. TIMELESS IMPACT.</div>
+  </nav>
+  <main>
+    <section class="hero" aria-label="Welcome to Thrills Couture">
+      <div class="hero-copy"><p class="eyebrow"><span></span> THE ART OF GETTING DRESSED</p><h1>Make every<br>entrance <em>count.</em></h1><p class="hero-description">Considered pieces, beautiful fabrics and finishing touches that make your style unmistakably yours.</p><div class="hero-actions"><a href="#shop" class="button-dark">Explore the collection <span>↗</span></a><a href="#our-edit" class="text-link">Discover our edit</a></div><div class="hero-footnote"><span class="hero-star">✳</span><span>STYLE THAT SPEAKS<br><b>BEFORE YOU DO.</b></span></div></div>
+      <div class="hero-art"><img src="Images/freepik__a-proffesional-fashion-ecommerce-hero-banner-for-a__61016.png" alt="Fashion and style collection" onerror="this.onerror=null;this.src='Images/home-pg.jpg'"><div class="hero-image-caption"><span>THE THRILLS EDIT</span><span>01 / 04</span></div><div class="glass-note"><span class="glass-note-icon">✦</span><span><b>Details matter.</b><small>Find the piece that feels like you.</small></span></div></div>
+      <div class="hero-index">LAGOS · EVERYWHERE</div>
+    </section>
+    <section class="category-strip" id="our-edit"><div><p class="eyebrow">YOUR WARDROBE, REIMAGINED</p><h2>Find your kind of <em>extraordinary.</em></h2></div><p class="category-description">From the fabric that starts an idea to the finishing detail that completes it.</p></section>
+    <section class="shop-section" id="shop"><div class="section-top"><div><p class="eyebrow">A LITTLE SOMETHING FOR EVERY YOU</p><h2>Shop the collection</h2></div><span class="results-count" id="resultsCount">CURATED FOR YOU</span></div>
+      <div class="category-chips" aria-label="Filter products"><button class="filter-btn active" data-category="all" type="button">All pieces</button><button class="filter-btn" data-category="fabrics" type="button">Fabrics</button><button class="filter-btn" data-category="womenswear" type="button">Ladies' wear</button><button class="filter-btn" data-category="occasionwear" type="button">Occasionwear</button><button class="filter-btn" data-category="accessories" type="button">Accessories</button></div>
+      <div class="product-grid js-product-grid" aria-live="polite"></div><div class="no-results" id="noResults" hidden><span>✳</span><h3>No pieces found just yet.</h3><p>Try another search or explore the full collection.</p><button id="resetSearch" type="button">View all pieces</button></div>
+    </section>
+    <section class="closing-banner"><span class="closing-star">✳</span><div><p class="eyebrow">YOUR STYLE. YOUR STORY.</p><h2>Wear what feels <em>like you.</em></h2></div><a href="#shop" class="button-light">Find your next piece <span>↗</span></a></section>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="index.html">THRILLS <small>COUTURE</small></a><span>Thoughtfully curated. Always you.</span><span>© <span id="currentYear"></span> Thrills Couture</span></footer>
+  <div class="toast" id="cartToast" role="status" aria-live="polite">Added to your bag</div>
+  <script type="module" src="Scripts/thrills.js"></script>
+</body>
+</html>
